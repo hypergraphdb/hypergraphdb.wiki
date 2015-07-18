@@ -122,4 +122,4 @@ Asking for atoms with a specific type is akin to a _from_ clause in an SQL query
 | subsumes(x)           | the atom must subsume (i.e. be more general) the atom specified in the condition |
 | subsumed(x)           | the atom must **be** subsumed (i.e. be more specific) by the atom specified in the condition |
 
-[<< Prev - Atom Types](IntroHGTypes.md)  [Next - Graph Traversals >>](IntroGraphTraversals.md)
+[<< Prev - Atom Types](IntroHGTypes)  [Next - Graph Traversals >>](IntroGraphTraversals)
