@@ -8,13 +8,13 @@ The following short sections go through the basics of installing HyperGraphDB, c
 The pages are written mostly in tutorial style. And while there are no accompanying sources with all the examples, you are encouraged to copy and paste code from the tutorial and run it and play with it.
 
   1. [Installing HyperGraphDB](IntroInstall)
-  1. [Creating a Database](IntroDBCreate.md)
-  1. [Storing Data](IntroStoreData.md)
-  1. [Atom Handles](IntroHGHandles.md)
-  1. [Atom Types](IntroHGTypes.md)
-  1. [Querying](IntroQuerying.md)
-  1. [Graph Traversals](IntroGraphTraversals.md)
-  1. [Indexing](IndicesHowto.md)
-  1. [Transaction Essentials](IntroTransactions.md)
+  1. [Creating a Database](IntroDBCreate)
+  1. [Storing Data](IntroStoreData)
+  1. [Atom Handles](IntroHGHandles)
+  1. [Atom Types](IntroHGTypes)
+  1. [Querying](IntroQuerying)
+  1. [Graph Traversals](IntroGraphTraversals)
+  1. [Indexing](IndicesHowto)
+  1. [Transaction Essentials](IntroTransactions)
 
-[Start Here >>](IntroInstall.md)
+[Start Here >>](IntroInstall)
