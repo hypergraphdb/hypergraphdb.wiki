@@ -54,4 +54,4 @@ As mentioned above, deadlock detection is an important aspect of ensuring seamle
 
 The full transaction API is documented in the `org.hypergraphdb.transaction` package.
 
-[<< Prev - Indexing](IndicesHowto.md)
+[<< Prev - Indexing](IndicesHowto)
