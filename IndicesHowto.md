@@ -45,4 +45,4 @@ List<ByPartIndexer> byPartIndexers = hg.getAll(graph, hg.type(ByPartIndexer.clas
 
 That said, removing an `HGIndexer` atom without going through the `HGIndexerManager.unregister` method would be a bad idea because the underlying storage won't be cleaned up.
 
-[<< Prev - Graph Traversals](IntroGraphTraversals.md)  [Next - Transaction Essentials >>](IntroTransactions.md)
+[<< Prev - Graph Traversals](IntroGraphTraversals)  [Next - Transaction Essentials >>](IntroTransactions)
