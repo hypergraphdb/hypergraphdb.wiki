@@ -1,6 +1,6 @@
 # Installation and Deployment
 
-This page describes the installation of HyperGraphDB from an official release package. If you would like to build and install the system directly from source, please refer to the [Installing from Source](CompilationAndDeployment.md) page. Note that every official release comes with source code, so it is always possible to examine the code, experiment, and apply patches if need be.
+This page describes the installation of HyperGraphDB from an official release package. If you would like to build and install the system directly from source, please refer to the [Installing from Source](CompilationAndDeployment) page. Note that every official release comes with source code, so it is always possible to examine the code, experiment, and apply patches if need be.
 
 HyperGraphDB provides an embedded database library that you can use to create and manage databases in your application. With HyperGraphDB, there is no client/server communication layer, however, it is possible to create distributed databases with additional peer-to-peer (P2P) libraries. HyperGraphDB manages databases through its underlying storage mechanism, specifically Oracle's Berkeley DB (standard edition). HyperGraphDB supports both Berkeley DB's native C interface as well as the Java Edition (JE). The default storage implementation is JE, which performs even better than the native for small to moderate datasets. If you would like to use the native version, then Berkeley DB's native (JNI) library must be included in the system path of your application.
 
@@ -84,4 +84,4 @@ You configure HyperGraphDB by setting parameters to a [HGConfiguration](http://w
 The above will force HyperGraphDB to use the BerkeleyDB native implementation.
 
 
-[Next - Creating a Database >>](IntroDBCreate.md)
+[Next - Creating a Database >>](IntroDBCreate)
