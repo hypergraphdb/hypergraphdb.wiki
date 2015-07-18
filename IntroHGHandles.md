@@ -23,4 +23,4 @@ However, you must be careful that the object whose handle you're trying to obtai
 
 In general, you would use the Java object reference whenever you have to work with the actual data value and/or you want to isolate an application layer from the HyperGraphDB API. And you would use the `HGHandle` interface when you are mindful of memory consumption and/or you are working mainly with the graph structure of your data, rather than individual atoms.
 
-[<< Prev - Storing Data](IntroStoreData.md)  [Next - Atom Types >>](IntroHGTypes.md)
+[<< Prev - Storing Data](IntroStoreData)  [Next - Atom Types >>](IntroHGTypes)
