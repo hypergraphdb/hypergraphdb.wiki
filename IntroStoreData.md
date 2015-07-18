@@ -20,7 +20,7 @@ There is nothing "graphish" in this example - we are just adding some data in ou
   * Record type inheritance information.
   * Some sensible details that you will learn in the course of usage ;)
 
-Note that when `mybook` is added, we assign the result to a variable of type `HGHandle`. This is essentially an identifier within the HyperGraphDB system, explained in more detail in the [Atom Handles](IntroHGHandles.md) topic. A newly added object will have its handle/identifier assigned by the system. If a Java object is already known to the system, you can update it in storage without passing the handle. But you need the handle when you want to delete some data:
+Note that when `mybook` is added, we assign the result to a variable of type `HGHandle`. This is essentially an identifier within the HyperGraphDB system, explained in more detail in the [Atom Handles](IntroHGHandles) topic. A newly added object will have its handle/identifier assigned by the system. If a Java object is already known to the system, you can update it in storage without passing the handle. But you need the handle when you want to delete some data:
 
 ```
 ...
@@ -62,7 +62,7 @@ There are a couple of general default implementations of the `HGLink` interface:
 
   * The [HGPlainLink](http://www.kobrix.com/javadocs/hgcore/org/hypergraphdb/HGPlainLink.html) class is a link implementation that carries no additional information with. It contains no additional data and its type is general with no special meaning.
   * The [HGValueLink](http://www.kobrix.com/javadocs/hgcore/org/hypergraphdb/HGValueLink.html) class is similar to `HGPlainLink`, but it allows you to embed an arbitrary Java object in it as "payload". Instances of such links will take on the type of the "payload" object.
-  * The [HGRel](http://www.kobrix.com/javadocs/hgcore/org/hypergraphdb/atom/HGRel.html) class is a labeled link implementation with type constraints to its target set (i.e. its arguments). Use of this type of links is documented in [this topic](RefLabeledRelations.md).
+  * The [HGRel](http://www.kobrix.com/javadocs/hgcore/org/hypergraphdb/atom/HGRel.html) class is a labeled link implementation with type constraints to its target set (i.e. its arguments). Use of this type of links is documented in [this topic](RefLabeledRelations).
 
 Here's an example of using the `HGValueLink`:
 
@@ -76,6 +76,6 @@ Here's an example of using the `HGValueLink`:
 
 While in general HyperGraphDB strives for a minimal API intrusiveness, implementing meaningful representations is best done by defining your own `HGLink` implementations. Other predefined links with specific semantics and some of which are used by HyperGraphDB itself can be found in the [atom package](http://www.kobrix.com/javadocs/hgcore/org/hypergraphdb/atom/index.html).
 
-Note the use of the [HGHandle](http://www.kobrix.com/javadocs/hgcore/org/hypergraphdb/HGHandle.html) interface in the above example. Handles are the basic means to refer to atoms in HyperGraphDB as detailed in [this topic](IntroHGHandles.md).
+Note the use of the [HGHandle](http://www.kobrix.com/javadocs/hgcore/org/hypergraphdb/HGHandle.html) interface in the above example. Handles are the basic means to refer to atoms in HyperGraphDB as detailed in [this topic](IntroHGHandles).
 
-[<< Prev - Creating a Database](IntroDBCreate.md)  [Next - Atom Handles >>](IntroHGHandles.md)
+[<< Prev - Creating a Database](IntroDBCreate)  [Next - Atom Handles >>](IntroHGHandles)
