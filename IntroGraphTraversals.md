@@ -68,4 +68,4 @@ This reversed order affects which siblings are first returned. As an example, im
    }
 ```
 
-[<< Prev - Querying](IntroQuerying.md)  [Next - Indexing >>](IndicesHowto.md)
+[<< Prev - Querying](IntroQuerying)  [Next - Indexing >>](IndicesHowto)
