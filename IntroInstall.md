@@ -6,7 +6,7 @@ HyperGraphDB provides an embedded database library that you can use to create an
 
 # Getting HyperGraphDB with Maven
 
-As of version 1.2 all HyperGraphDB and dependencies are managed in a Maven repository located at http://www.hypergraphdb.org/maven. To links HyperGraphDB to your project through Maven:
+As of version 1.2 all HyperGraphDB and dependencies are managed in a Maven repository located at <a href="http://www.hypergraphdb.org/maven" target="_blank">http://www.hypergraphdb.org/maven</a>. To links HyperGraphDB to your project through Maven:
 
 Add the HyperGraphDB repository to your pom:
 ```
