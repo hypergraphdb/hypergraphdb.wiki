@@ -68,4 +68,4 @@ Naturally, configuration options are ignored in calls to `HGEnvironment.get`  fo
 
 **Note:** there are no creation time configuration options at this point, only runtime options which you can vary every time you open your database instance.
 
-[<< Prev - Installing HyperGraphDB](IntroInstall.md)  [Next - Storing Data >>](IntroStoreData.md)
+[<< Prev - Installing HyperGraphDB](IntroInstall)     [Next - Storing Data >>](IntroStoreData)
