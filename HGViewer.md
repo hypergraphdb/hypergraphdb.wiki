@@ -82,7 +82,7 @@ Source code is organized in the following top-level directories:
 
 ## Compiling the Source
 
-HGViewer uses the [ANT build system](http://ant.apache.org). You can compile, build and zip the distribution with the top-level ant script. The only prerequisite is the HyperGraphDB jar which you can take from the HyperGraphDB distribution or build from source. For more information see http://code.google.com/p/hypergraphdb/wiki/IntroInstall. Place the hgdbfull.jar in the project's top directory or change the value of hgdb\_jar property to point to HyperGraphDB jar.
+HGViewer uses the [ANT build system](http://ant.apache.org). You can compile, build and zip the distribution with the top-level ant script. The only prerequisite is the HyperGraphDB jar which you can take from the HyperGraphDB distribution or build from source. For more information see IntroInstall. Place the hgdbfull.jar in the project's top directory or change the value of hgdb\_jar property to point to HyperGraphDB jar.
 
 The following table describes the three targets used to build HyperGraphDB for deployment:
 
