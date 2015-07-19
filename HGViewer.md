@@ -12,12 +12,6 @@ The HGViewer is a library and an application that helps to visually represent pa
   * Additional drawing mode that lets you add hand-written comments over the viewed graph
 
 
-## Screenshots
-
-|Standalone |Embedded in Seco|
-|:----------|:---------------|
-|![![](http://www.freeimagehosting.net/uploads/th.f290f0e2be.jpg)](http://www.freeimagehosting.net/image.php?f290f0e2be.jpg)|![![](http://www.freeimagehosting.net/uploads/th.5cc059ad1e.jpg)](http://www.freeimagehosting.net/image.php?5cc059ad1e.jpg)|
-
 ## Standalone vs. Embedded
 As you can see from the above screenshots, the two versions of the HGViewer have few differences. The standalone viewer provides lazier GUI interface: object inspector is always visible, portions of the viewed graph could be exported in another viewer in the built-in tabbed pane and so on. But you should explicitly place additional jars used by the viewed graphs in the /lib folder of the viewer installation and you don't have the scripting capabilities provided by Seco. Moreover the standalone version doesn't provide any means to switch focus to a completely different place in the graph, or do a search in some other way, as one could do by scripting within Seco. So using the viewer within Seco is the recommended way.
 
@@ -41,22 +35,6 @@ The unzipped archive contains the following:
 | `jars/`                | Third-party Java library dependencies. Note that not all libraries in this directory are needed in every situation. Jar dependencies are described below . |
 | `javadoc/`            | API documentation in HTML format.                   |
 
-## Third-party Java library dependencies
-The following table describes the HGViewer jar dependencies. It's up to you to decide which of them to include according the way you plan to use HGViewer.
-| `freehep-base.jar`         | Common functionality to all freehepXXX jars. |
-|:---------------------------|:---------------------------------------------|
-| `freehep-graphics2d.jar`   | Common functionality to all freehepXXX jars. |
-| `freehep-graphicsio.jar`   | Common functionality to all freehepXXX jars. |
-| `freehep-graphicsio-gif.jar`         |Export the HGViewer canvas in GIF format.     |
-| `freehep-graphicsio-pdf.jar`         | Export the HGViewer canvas in PDF format.    |
-| `freehep-graphicsio-ps.jar`         | Export the HGViewer canvas in PS format.     |
-| `freehep-graphicsio-svg.jar`         | Export the HGViewer canvas in SVG format.    |
-| `freehep-graphicsio-swf.jar`         | Export the HGViewer canvas in SWF format.    |
-| `l2fprod-common-sheet.jar`         | Needed for GUI sheets used to define/modify node/edge painters. |
-| `org-netbeans-swing-outline.jar`         | Used for the Object Inspector used to examine the value of currently selected node in the viewer. |
-| `piccolo.jar`              | Piccolo project jar.                         |
-| `piccolox.jar`             | Piccolo project jar.                         |
-All freehepXXX jars are used in a single place in the viewer - Export command. If you didn't plan to used it, you could remove these jars. If you are going to use HGViewer inside Seco, you'll not need piccolo, piccolox and l2fprod-common-sheet jars, because they are already included in Seco.
 
 ## Running HGViewer
 
