@@ -1,10 +1,10 @@
-# Introduction
+# OWL Code Sample
+
+## Introduction
 
 This page contains code snippets answering "how do I?" type of questions regarding the HyperGraphDB based OWL implementation. I've deliberately avoided extensive text outside code: explanations are in the form of comments.
 
-# Getting Started
-
-### Getting and OWLOntologyManager
+## Getting and OWLOntologyManager
 
 The `OWLOntologyManager` is the main entry point to the OWL API. You can have multiple managers, but each is linked to a single database location. To obtain an `OWLOntologyManager` use the `org.hypergraphdb.app.owl.HGOntologyManagerFactory`:
 
@@ -22,7 +22,7 @@ HGDBOntologyManager manager = HGOntologyManagerFactory.getOntologyManager("/var/
 
 `HGDBOntologyManager` inherits from `OWLOntologyManager`, by the way.
 
-### The OWL Repositories
+## The OWL Repositories
 
 The deal with actual database operations and various HGDB implementation extras, there is the notion of a `HGDBOntologyRepository`. An OWL repository is associated with a HyperGraphDB instance. Depending on the type of functionality you want, you can create one of several variants of a repository:
 
@@ -60,6 +60,6 @@ versionOnto = repo.addVersionControl(onto, "username");
 
 That's all there is to it. The username provided as the 2nd argument to the `addVersionControl` method is just for the initial commit. It is not permanently associated with the ontology and each separate commit can be based on a separate username.
 
-### Modify a Versioned Ontology
+## Modify a Versioned Ontology
 
-### Create a Version Branch
+## Create a Version Branch
