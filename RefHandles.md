@@ -1,3 +1,5 @@
+# HyperGraphDB Handles
+
 Handles are HyperGraph’s notion of a reference to an atom. Within the HyperGraph API, each atom if referred to by its handle. A handle is represented by the marker HGHandle interface. To obtain an atom instance, the application needs its handle. To construct a link between atoms, all of their handles are needed.
 
 Handles are of two types: HGLiveHandle and HGPersistentHandle. Live handles refer to atoms loaded in main memory. Persistent handles refer to atoms in permanent storage. HGPersistentHandle is an abstract class and allows for potentially different implementations of persistent handles as long as they are able to convert themselves to byte arrays. HyperGraph comes with a predefined UUIDPersistentHandle implementation based on universally unique identifiers.
