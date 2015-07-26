@@ -1,3 +1,5 @@
+# HyperGraphDB Applications
+
 ## What Are HGDB Applications?
 
 HyperGraphDB Applications are application components that rely on its meta-model and storage engine to represent various domains, implement algorithms or integrate with existing systems and standards.
