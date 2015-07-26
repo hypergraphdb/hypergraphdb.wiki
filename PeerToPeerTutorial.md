@@ -1,3 +1,5 @@
+# Getting Started with a HyperGraphDB Peer-to-Peer Network
+
 This short tutorial walks you through the basics of setting a P2P network, gives some background on the communication framework used and finishes with a simple example of moving atoms from one peer to another.
 
 ## Configuring the XMPP Server
