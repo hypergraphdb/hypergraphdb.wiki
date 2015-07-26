@@ -1,3 +1,5 @@
+# The Runtime Atom Cache
+
 The AtomCache, in the current implementation, is  a simple class maintaining several maps holding the live data related to an atom.  HyperGraph and HGTypeSytem both use the cache to store live information. The maps comprising the atom cache are the following:
 
 •	liveHandles – maps HGPersistentHandles to LiveHandles
