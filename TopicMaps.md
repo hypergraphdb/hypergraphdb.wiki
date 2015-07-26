@@ -1,3 +1,5 @@
+# TopicMaps Standard Resources
+
 ## What Are Topic Maps
 
 Topic maps are a knowledge representation standard, an RDF rival that did not get as much traction, but is nonetheless supported by an active and enthusiastic community. Whereas in RDF the basis is a subject-predicate-object relationship stemming from traditional logic, topic maps are based on the intuition that knowledge is best represent as a network of interdependent concepts. Topic maps were conceived as a meta-model to talk about information resources. Key concepts are _topics_, _associations_ between topics and _occurrences_ of topics within specific information resources. In a way, RDF makes a commitment about the existence of real world objects that must be described through a series of predicates while topic maps remains within the realm of pure discourse (the information space).
