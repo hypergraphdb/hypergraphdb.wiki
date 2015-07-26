@@ -1,3 +1,5 @@
+# The Type System
+
 One of the basic requirements for HyperGraph is the ability to store arbitrary types of data as atoms. Another requirement is language interoperability. We would like to be able to work with the same underlying graph database from different host languages. This means that actual data must be recorded in language neutral format and, in addition, typing information must be extensible and language neutral itself. Combined, those requirements translate to the following more concrete goals:
 
 1.	Embed the typing system into HyperGraph itself so that new types can be created, manipulated and searched in a way similar to atoms.
