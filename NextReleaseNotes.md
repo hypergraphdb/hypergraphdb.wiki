@@ -1,3 +1,5 @@
+# Changes for HyperGraphDB, Next Release
+
   * Fixed a bug in compiled queries around not-yet-existing types.
   * Fixed a bug when using HyperGraph.define on HGValueLink.
   * Fixed issue #91 (on Google Code), orderedLinkCondition throws NPE in hashCode
