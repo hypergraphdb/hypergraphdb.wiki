@@ -1,13 +1,16 @@
+# Minimalistic Getting-Started
+
 DISCLAIMER: this page is written by Users. It is not an "official" hypergraphDB document. It is continually extended. Corrections and feedback welcome.
 
-# Intro
+## Intro
+
 This wiki gives a short introduction on the most common tasks you will do with hypergraphdb. These tasks include creating a database, store, query and retrieve objects and links, traverse a graph and create indexes.
 
 
-# Overview
+## Overview
 
 
-# How to setup HypergraphDB?
+## How to setup HypergraphDB?
 You just need 3 jar files in your classpath:
   * hgdb-version.jar
   * hgdbbje-version.jar
@@ -16,14 +19,14 @@ You just need 3 jar files in your classpath:
 To get them, download hgdbdist-1.2-final.tar.gz and
 bdb50\_lin64\_libs.tgz from [here](http://code.google.com/p/hypergraphdb/downloads/list). Get the hypergraphDB jars out of the libs directory and the je.jar from the toplevel directory of the bdb50\_lin\_libs.tgz contents.
 
-# How to build?
+## How to build?
 **Reminder**:
 most users skip this section. No need to build for typical usages of hypergraphDB.
 
-## maven
+### maven
 mvn is now the build tool to use. Note, that it is not intended to be used from the top-level of the source tree. The top-level parent pom is there as a place holder for common configuration settings. Start by building 'core' and then storage/bdb-je.
 
-## ant
+### ant
 There are working build.xml files with jar dependencies for the following sub-projects which have to be build separately:
 1) core - has to be build first, the others use a relative path to
 include the hgdb-1.2.jar as a dependency
@@ -36,7 +39,7 @@ For in-depth info, check
 [here.](http://www.hypergraphdb.org/learn?page=IntroInstall&project=hypergraphdb)
 
 
-# How to instantiate HyperGraphDB? - Hello World
+## How to instantiate HyperGraphDB? - Hello World
 Just a kind of 'Hello World' example to show up how easy it is to instantiate HypergraphDB and .
 ```
 HyperGraph graph = new HyperGraph("/path/to/workdir/bje");
@@ -52,7 +55,7 @@ Notes:
   * do not forget to close after usage, because that might lead to corruption. It's recommended to wrap your code in a try block, and ensure graph.close() in a finally block.
 
 
-# How to store and retrieve data? - the trivial way
+## How to store and retrieve data? - the trivial way
 ```
 String someObject = "Lorem ipsum";
 HGHandle handle1 = graph.add(someObject);
@@ -70,7 +73,7 @@ Notes:
   * If graph.add(someObject) is called more than once (for example by accident, each time you run a given program), you would end up with duplicates that can be disturbing when querying.
   * the second println demonstrate that we get a fully functional java object, in that case, it has a working toUpperCase method. This shows that hypergraphDB is not only a graph-database, but also a full object-oriented database.
 
-# How to design your classes... custom types?
+## How to design your classes... custom types?
 HypergraphDB has a powerful and highly customizable type system that can represent any Java type (and more). However, the custom type details can be confusing.
 **The good news is that you don't need to fiddle with custom type implementations at all, as long as you define your classes according to the [Java Bean standard](http://en.wikipedia.org/wiki/JavaBeans#JavaBean_conventions)**: this simply means that your class must provide a null-argument-constructor and each property must have a getter and setter.
 For example, the java Bean definition of the class of the book example from [here](http://www.hypergraphdb.org/learn?page=IntroStoreData&project=hypergraphdb) would look like this:
@@ -92,7 +95,7 @@ public class Book {
 That really is all there is to it!
 
 
-# How to store and retrieve data without knowing the handle? - querying basics
+## How to store and retrieve data without knowing the handle? - querying basics
 Querying is done conveniently by using the static helper class "hg":
 ```
 import org.hypergraphdb.HGQuery.hg.*;
@@ -135,7 +138,7 @@ where "QueryCondition" in our example is hg.type(String.class), but of course th
 For official query documentation see [here](https://code.google.com/p/hypergraphdb/wiki/IntroQuerying)
 
 
-# How to query?
+## How to query?
 Sometimes you need handles and also you do not want to dereference and deserialize all results of a query into memory. To query by returning handles is easy. It's the same as with getOne/getAll, but instead of h.getOne you use hg.findOne. Instead of hg.getAll, use hg.findAll.
 
 We use this to confirm that we created actual duplicate atoms in the "Lorem ipsum" example above. We printout the handles, and check for equality with the handles obtained before:
@@ -157,7 +160,7 @@ true
 For official query documentation see [here](https://code.google.com/p/hypergraphdb/wiki/IntroQuerying)
 
 
-# How to store data uniquely?
+## How to store data uniquely?
 How to make sure that a given data is stored only once, even when -by accident or not- the data is stored twice?
 
 ```
@@ -172,7 +175,7 @@ System.out.println("Are those two handles duplicates, i.e. two distinct handles?
 
 Note that logically there is a cost associated with checking if a given datum already exists. If you don't need unique atoms, graph.add is faster.
 
-# How to create Links and query for Links?
+## How to create Links and query for Links?
 
 Till now there was nothing graph, only object-oriented database functionality. We also did not do particularly interesting queries.
 
@@ -187,7 +190,7 @@ querying for link returned that duplicate Link? :true
 
 For official query documentation see [here](https://code.google.com/p/hypergraphdb/wiki/IntroQuerying)
 
-# How to make your own link?
+## How to make your own link?
 You might wonder where typical graph / hypergraph edges are in HypergraphDB.
 Hgdb relies on a more general concept of a graph, which is based on tuples rather than the more common definition of sets of pairs.
 The main difference is that you must define the meaning of the position in the tuple yourself. You do that by implementing the HGLink interface, or simply by extending HGPlainLink. Hgdb itself is "unaware" which element(s) constitute the head / tail respectively.
@@ -247,7 +250,7 @@ public class HGBergeLink extends HGPlainLink
 
 ```
 
-# How to make relationships?
+## How to make relationships?
 In the example above, we are created a link, but the information that the contained atoms are duplicates is silent.
 In order to create a meaningful relationsship, there is -among other ready-made links- HGRel. Since HGRel is part of a more powerful mechanism, you first define a HGRelType (which is comparable to a SQL table definition). In there you define the (~table) name, and the types of the atoms participating in the relationship. Since being duplicate or not is general, we use the Top-Type here.
 
@@ -263,7 +266,7 @@ In order to create a meaningful relationsship, there is -among other ready-made 
 => does handle2 have a duplicate? : true
 
 
-# How to query for properties?
+## How to query for properties?
 Consider you have a Bean like this:
 
 ```
@@ -319,7 +322,7 @@ Not a Hugo: surname:Camus . first name: Albert
 For official query documentation see [here](https://code.google.com/p/hypergraphdb/wiki/IntroQuerying)
 
 
-# How to and why index?
+## How to and why index?
 Indexing is not required for querying, but done for performance reasons. For the above example, you would define an index like this before running the query:
 ```
     HGHandle bTypeH = graph.getTypeSystem().getTypeHandle(Name.class);
@@ -328,7 +331,7 @@ Indexing is not required for querying, but done for performance reasons. For the
         graph.runMaintenance();
 ```
 
-# How to traverse a graph in HypergraphDB?
+## How to traverse a graph in HypergraphDB?
 ```
          String[] strings = "Look here, this is a String, that is gonna be split into words and linked together".toLowerCase().replaceAll(",", "").split("\\s+");
         HGHandle[] stringsHandles = new HGHandle[strings.length];
@@ -352,7 +355,7 @@ Indexing is not required for querying, but done for performance reasons. For the
 
 
 
-# How to find the shortest path?
+## How to find the shortest path?
 Assuming you have a graph with stored atoms A to Z, and some links that interconnect them in some way, such that A and Z are connected. For finding the shortest path between A and Z:
 
 ```
@@ -393,16 +396,16 @@ However, this doesn't give you directly the shortest path, it has to be extracte
 
 
 
-# How and when to create custom types?
+## How and when to create custom types?
 Generally you don't have to create a custom HGDB type yourself. If you just add an object of your type to the DB, it will create a corresponding HGDB type for you. If you make that choice to let HGDB create the type, you have to provide a default constructor (that is, a constructor with zero arguments) for your class.
 If you want to create the type yourself, say because you want to optimize how the objects are stored, then for a property-based query to work you'd have to implement the HGCompositeType and HGAtomType interfaces.
 
-# When to close, when to leave open?
+## When to close, when to leave open?
 If hypergraphdb is killed before the clean shutdown process has succeeded, there might be data loss. In production systems, you are recommended to wrap your code in a try block, and ensure graph.close() in a finally block.
 Since in most situations there is no real danger of ungraceful shutdown, and since opening and closing are associated with a cost, you can usually leave the database open until the application finished (see [here](https://groups.google.com/d/topic/hypergraphdb/GVo4rGGFQfs/discussion)).
 
 
-# How to and why use transactions?
+## How to and why use transactions?
 All DB operations already ensure that a transaction is in effect so when you're doing single, isolated operations you don't have to wrap the code in a transaction. But if you want multiple operations to be executed atomically, then you should. Generally, transactions should be always used.
 
 ```
@@ -427,13 +430,13 @@ All DB operations already ensure that a transaction is in effect so when you're 
 ```
 For details, see [here](https://code.google.com/p/hypergraphdb/wiki/IntroTransactions)
 
-# How to represent my data?
+## How to represent my data?
 One point of confusion is what role links play in the representation of beans. The answer is: none, links are independent. This means the graph structure is something orthogonal  to, i.e. independent of, the representation of complex objects. If one wants to represent bean structures at the level of the atom graph, one can always write custom types to do it. However the current interfaces don't make it easy to do this in a generic way.
 So, it is recommended, that you make all your classes JavaBeans (and make sure they are recognized as such by the type system). This is the minimum to expose your "fields" and avoid you having to manually manage projection and custom types, etc.
 One pitfall is that non-primitive "fields" that are contained in your class, will be hidden and opaque and will prevent you from querying on them. In order to expose those relations, the easiest solution is to use links (alternatively, the HGAtomRef construct may help in some cases).
 In summary, a good way is save primitive values in your beans, save each component separately and use links (HGLink) to relate the different objects. Then you can really start enjoying HG with all its power. (snippets taken from [this forum thread](https://groups.google.com/d/topic/hypergraphdb/oYb5VZQV5cc/discussion), thanks to Alain and Boris).
 
-# How to increase performance?
+## How to increase performance?
   1. Unless you need strong guarantees, consider disabling transactions (!)
   1. When using transactions, consider wraping coherent chunks of ~100 operations into a transactions. This can reduce transaction overhead significantly. (not shown above)
   1. Unless in a distributed environment, consider using SequentialUUIDHandleFactory, which keeps related data close in the Btree used by BerkeleyDB
@@ -450,7 +453,7 @@ graph = HGEnvironment.get(HGDB_LOCATION, config);
 ```
 
 
-# How to bulk import data?
+## How to bulk import data?
   1. avoid assertAtom, instead use a simple Map to avoid duplicates
   1. for addition of lots of objects of the same type, use graph.add(object, typeHandle)
   1. if using transactions, wrap chunks of coherent data into transactions
@@ -505,5 +508,5 @@ Example bulk import demonstrating above points (untested code):
 
 Note: If your collection is very big (say >1000), and you have Transactions enabled, you may consider spliting your collection into chunks such that a single failure does not force the entire import to be rolled back and repeated.
 
-# Real World Example
+## Real World Example
 see [here](http://code.google.com/p/hypergraphdb/wiki/RealWorldExample)
