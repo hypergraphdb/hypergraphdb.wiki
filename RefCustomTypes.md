@@ -1,3 +1,5 @@
+# How To Develop a Custom Type
+
 ## Introduction
 
 This topic explains the details of writing a custom type for HyperGraphDB. Every atom in HyperGraphDB has one and only one type. This create a natural partition of the atom space according to type and usually a typing constraint is the first condition one specifies in a query. In a sense, types act as a natural categorization/labeling of atoms.
