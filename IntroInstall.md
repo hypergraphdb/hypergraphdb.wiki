@@ -1,10 +1,12 @@
-# Installation and Deployment
+# HyperGraphDB Installation
+
+## Installation and Deployment
 
 This page describes the installation of HyperGraphDB from an official release package. If you would like to build and install the system directly from source, please refer to the [Installing from Source](CompilationAndDeployment) page. Note that every official release comes with source code, so it is always possible to examine the code, experiment, and apply patches if need be.
 
 HyperGraphDB provides an embedded database library that you can use to create and manage databases in your application. With HyperGraphDB, there is no client/server communication layer, however, it is possible to create distributed databases with additional peer-to-peer (P2P) libraries. HyperGraphDB manages databases through its underlying storage mechanism, specifically Oracle's Berkeley DB (standard edition). HyperGraphDB supports both Berkeley DB's native C interface as well as the Java Edition (JE). The default storage implementation is JE, which performs even better than the native for small to moderate datasets. If you would like to use the native version, then Berkeley DB's native (JNI) library must be included in the system path of your application.
 
-# Getting HyperGraphDB with Maven
+## Getting HyperGraphDB with Maven
 
 As of version 1.2 all HyperGraphDB and dependencies are managed in a Maven repository located at <a href="http://www.hypergraphdb.org/maven" target="_blank">http://www.hypergraphdb.org/maven</a>. To links HyperGraphDB to your project through Maven:
 
@@ -31,13 +33,13 @@ Add the relevant dependencies (minimal set of components with BerkeleyDB JE stor
     </dependency>
 ```
 
-# Downloading and Installing HyperGraphDB
+## Downloading and Installing HyperGraphDB
 
 All official release packages are located at the [Google Code downloads area](http://code.google.com/p/hypergraphdb/downloads/list). The latest build is linked to at [HyperGraphDB download page](http://www.hypergraphdb.org/download).
 
 HyperGraphDB releases are distributed in compressed archive files  (`.tar.gz` for Unix platforms and `.zip` for Windows). To install a distribution, just unzip the archive into a directory of your own choosing.
 
-## Distribution Archive Content
+### Distribution Archive Content
 
 The unzipped archive contains the following (where ${version} stands for the current version of this distribution):
 
@@ -57,7 +59,7 @@ The unzipped archive contains the following (where ${version} stands for the cur
 | `src/`                 | The source code used to create the release package. Again each component is in its own subfolder. |
 | `ThirdPartyLicensing/` | Licensing information for HyperGraphDB dependencies, notably Oracle's Berkeley DB Standard Edition. |
 
-# Deploying Applications
+## Deploying Applications
 
 In total, the HyperGraphDB library consists of its own JAR files, Berkeley DB's `db-${dbversion}.jar` file or `je-${jeversion}`, optionally the third-party JAR files for peer-to-peer communication, and the Berkeley DB JNI library if you're using the native version. The specific JARS required by your application depend on the deployment scenario.
 
@@ -73,7 +75,7 @@ Here, $HGDB_ROOT refers to your HyperGraphDB installation directory and $PLATFOR
 <b>NOTE for Windows users</b>:<br>
 The Windows native libraries may require the installatioin of the Visual C++ runtime libraries. If you get a runtime error pertaining to DLL loading, try installing the MSVC++ redistribution package. As the location changes often, we're not providing a link, but you can easily search for it.
 
-## Configuration
+### Configuration
 
 As an embedded database, HyperGraphDB does not require any configuration outside of a few parameters that you can set at runtime. In fact, only a directory location where data will be stored is required. However, when deploying a node within a distributed environment, you will need to extra configuration depending on your particular deployment scenario. For more information, consult the DistributedHyperGraph Creating Distributed Databases] topic.
 
