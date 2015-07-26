@@ -1,4 +1,6 @@
-# Introduction
+# HyperGraphDB Core Tests.
+
+## Introduction
 
 The test suite is written using TestNG (testng.org), which is a bit of a better jUnit though it suffers from the same verbosity problem, but it's a well-known and popular framework.
 
@@ -7,7 +9,7 @@ Because of Maven peculiarities, there are two test sub-projects:
   * `test` which contains common test related utility classes, and data (in the form of Java beans and datasets) to use in other tests.
   * `testcore` which contains the test suite of the core package.
 
-# Running the Core Test Suite
+## Running the Core Test Suite
 
 First make sure the version in the POM files are all in synch. You need to build core, the default storage engine (BerkelyDB Java Edition) and the `test` package:
 
