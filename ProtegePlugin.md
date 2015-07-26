@@ -1,4 +1,6 @@
-# What Is It?
+# Protege OWL Editor Plugin
+
+## What Is It?
 
 The HGDB Protege Plugin integrates HyperGraphDB backed storage for OWL 2.0 ontologies with the popular Protege OWL editor (http://protege.stanford.edu/). The core features supported are:
 
@@ -7,7 +9,7 @@ The HGDB Protege Plugin integrates HyperGraphDB backed storage for OWL 2.0 ontol
   1. Team features include sharing ontologies on a common repository and managing versions following the Subversion model with a centralized location. Merging of change sets is supported, but branching is not available yet (planned for next release).
   1. A few extra improvements to Protege itself that help dealing with large-scale ontologies such as search box for long lists of individuals or properties in some dialog boxes.
 
-# Installation and Compatibility
+## Installation and Compatibility
 
 Protege itself is build on [OSGI](http://www.osgi.org) and the plugin comes in the form of several bundles that you install simply by copying over in your Protege home installation directory. The downloads below are zip files that you can directly unzip into your protege home and restart protege:
 
@@ -19,13 +21,13 @@ Protege itself is build on [OSGI](http://www.osgi.org) and the plugin comes in t
 
 > [download http://hypergraphdb.org/files/ProtegeHGDBPlugin-1.7.0.zip](http://hypergraphdb.org/files/ProtegeHGDBPlugin-1.7.0.zip)
 
-# How to Use the Plugin
+## How to Use the Plugin
 
 A quick 5 minute screen cast will walk you through the menus and operations available: http://sharegov.org/protegehgdb/HGOWLScreencast3.mp4
 
 If you have any questions, please do not hesitate to seek help on the [HyperGraphDB Google Group](https://groups.google.com/forum/?hl=en#!forum/hypergraphdb)
 
-# Building From Source Code
+## Building From Source Code
 
 If you want to build the latest code, for example in order to take advantage of a bug fix or because you want to make some changes yourself, please follow these steps:
 
