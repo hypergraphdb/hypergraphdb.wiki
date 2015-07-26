@@ -1,3 +1,5 @@
+# Changes for HyperGraphDB, Release 1.2
+
   * Fixed HGEnvironment.isOpen.
   * Added global configuration option for the default "keep incident atoms" parameter of HyperGraph.remove.
   * Added predefined type for the immutable Pair class.
