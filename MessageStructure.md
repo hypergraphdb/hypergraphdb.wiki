@@ -1,4 +1,6 @@
-# Introduction
+# P2P Message Structure and Implementation
+
+## Introduction
 
 This document is intended to describe the structure of the messages that are exchanged between HGDB peers.
 
@@ -7,7 +9,7 @@ The core attribute of a message are defined in the [FIPA ACL Message Structure S
 The most important attribute is the performative which defines the "speech act". We attempt to follow the semantics of communication performatives which is described in the [FIPA Communicative Act Library Specification](http://www.fipa.org/specs/fipa00037/SC00037J.html)
 
 
-# Message Structure
+## Message Structure
 
 At the top level of any HGDB message the following attributes will be available:
 
