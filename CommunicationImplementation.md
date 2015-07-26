@@ -1,4 +1,6 @@
-# Introduction
+# The Framework for Communication Activities
+
+## Introduction
 
 HyperGraph peers communicate through structured messages following a broad communication framework based on the Agent Communication Language (ACL) established by the FIPA standard (see http://www.fipa.org), which itself evolved from the Knowledge Query and Manipulation Language (KQML - see http://www.cs.umbc.edu/kqml/). In essence, the message framework defines a set of communication (or speech) acts that roughly formalise the intention of the communicating agent.
 
@@ -13,7 +15,7 @@ Thus, peers perform tasks (i.e. accomplish goals) by running asynchronous activi
   1. A set of predefined services such as replication and a straightforward client-server access to HyperGraphDB instances.
 
 
-# Activities
+## Activities
 
 Activities in the HyperGraphDB peer-to-peer framework are the asynchronous processes through which peers communicate. An activity will generally represent a particular task to be accomplished or a sub-task of a larger task. An activity spans any number of peers at any given time.
 
@@ -34,7 +36,7 @@ The `initiate` method is called only at the peer first starting the activity and
 
 Additionally, it is possible to override the `getType()` method to provide a custom type name for an activity's type. By default, it is the fully-qualified classname, which has several drawbacks: it is harder to read by humans, it is tied to a one class implementation at all peers and it is Java language dependent.
 
-## Activity Types and Factories
+### Activity Types and Factories
 
 Activity type names are not just for display purposes. The framework needs to be able to create activity instances given a type name and an incoming message. This is accomplished by providing the framework with an `ActivityFactory` for each activity type:
 
@@ -71,7 +73,7 @@ The third form is used preferably, then the second, then the first. Given that a
     thisPeer.getActivityManager().registerActivityType(MyActivity.class);
 ```
 
-## Activities Lifecycle
+### Activities Lifecycle
 
 Activities accomplish their task in discrete units of work that are scheduled to run in the peer thread pool. The lifetime and scheduling of activities is orchestrated by the peer-wide instance of `org.hypergraphdb.peer.workflow.ActivityManager` (accessible through `HyperGraphPeer.getActivityManager()`). In order to ensure proper sequencing/ordering of those units of work, each activity has an associated queue of actions to be performed. In general, an action simply amounts to the handling of incoming message and modifying the internal activity state somehow, but it is possible to add actions to the queue that are unrelated to messages.
 
@@ -115,7 +117,7 @@ The last method is most convenient when you are just interested to do something 
 
 [[TODO - document cancellation when implement. How does cancellation at one peer affect the activity at other peers, performative used to signal it etc.](.md)]
 
-## Workflow States
+### Workflow States
 
 Finite state machines (FSMs) are a generally good paradigm for implementing asynchronous processes. And even if a particular activity implementation is not entirely based on the FSM concept, its lifecycle will always follow a pattern where the activity is created, started and then it finishes (successfully or not). So the framework mandates the use of a few basic workflow states to capture this very pattern. And it also allows for the definition of an arbitrary number of custom ones so as to facilitate implementations following the FSM paradigm. The predefined states are summarized in the following table:
 
@@ -164,7 +166,7 @@ The names that you give are case-sensitive. That may be important if you are usi
 
 Each mutable WorkflowState can have any number of `StateListener`s attached to it. Whenever the value of the state changes, listeners are called in the order in which they were added. The framework itself relies on workflow state listeners to track an activity's state and decide when to remove it from scheduling etc.
 
-## FSMActivity
+### FSMActivity
 
 The `FSMActivity` base class offers an easy way to implement activities using the finite-state-machines paradigm. Each FSMActivity moves from workflow state to workflow state based on the handling of external events. There are two types of such external events: (1) messages received from other peers and (2) State changes in sub-activities (i.e. activities to which the FSMActivity is a parent). Both kinds of events result in an action and a possible state change. Event handling is done by implementing the following general interface:
 
@@ -235,7 +237,7 @@ Here is an example of a transition taken from the predefined `AffirmIdentity` ac
 To implement an FSMActivity, extend the `org.hypergraphdb.peer.workflow.FSMActivity` class, define and annotated all your transition methods and define an `initiate` method if
 needed.
 
-## Scheduling Algorithm
+### Scheduling Algorithm
 
 The scheduler works by maintaining a global queue of activities prioritized according to their wait time (the number of milliseconds elapsed since the last an activity ran) and the number of actions in their queue. A special case are activities that are currently waited on by a call to the blocking `Future.get` method on the `Future` instance associated with them - such activities always take priority over activities that are NOT waited on.
 
