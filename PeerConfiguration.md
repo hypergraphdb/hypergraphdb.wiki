@@ -1,3 +1,5 @@
+# The Top Level Configuration of a HyperGraphDB Peer
+
 Each peer can be configured before start by either using a file with the settings in JSON format or by creating a map with the properties (see the [Structs](http://www.hypergraphdb.org/docs/javadoc/org/hypergraphdb/peer/Structs.html) helper for some utility methods for creating such maps).
 
 ## Configuration Parameters
