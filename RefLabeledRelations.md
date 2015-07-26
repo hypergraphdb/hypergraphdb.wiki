@@ -1,11 +1,13 @@
-# Introduction
+# The HGRel Link Type
+
+## Introduction
 
 One of the predefined atom types that comes with HyperGraphDB is the HGRelType that allows you to managed labeled relationships between atoms. This is a very common case and there is absolutely nothing special in its implementation. It is provided both as an example of the notions of `atom type` and `atom type constructor`, and as a convenience.
 
 The goal of the `HGRelType` is the support of generic semantic relationships. Relationships in HyperGraph are generally represented as links between atoms. Plain links don't tell much about the nature of the
 relationship. So some sort of attributes are needed. The most simple and common case is where the relationship has a single attribute: its name. In addition, certain kind of relationships will always be between the same number of entities and between the sames types of entities. This is reflected in the new API in the org.hypergraphdb.atom package
 
-# Details
+## Details
 
 ```
 public class HGRel extends HGPlainLink
