@@ -1,4 +1,6 @@
-# Introduction
+# HGDB communication
+
+## Introduction
 
 This document is intended to describe the communication primitives that are used in the HGDB peer system.
 
@@ -6,7 +8,7 @@ The general principles the communication is built upon are:
   1. All communication is done asynchronously.
   1. Peers do not control each other, but each peer should be implemented so that it maximizes the output of the system. Workers should actually compete for jobs instead of clients competing for resources
 
-# Consistency
+## Consistency
 
 It is possible for an action to affect atoms on more than one peer and, as such, the problem of consistency is of actuality. Lets call all actions that affect the state of the atoms in a database "write actions". Given the design of our system we have the following requirements for the consistency implementations:
 
@@ -50,7 +52,7 @@ Every time a peer i signals an event to another peer j, it will also send the ve
 When peer j will start it will first publish all his interests and then start an "catch up" phase in which it sends each peer i the version number of the last event received from i and request any available updates.
 
 
-# Use cases
+## Use cases
 
 ## Peer i wants to save an atom (main flow)
 1. Peer i sends a **call-for-proposal** to peer j.
