@@ -1,3 +1,5 @@
+# Information Import of an Atom
+
 As with any other database, one of HyperGraph's core purposes is to simply store data that can be retrieved efficiently. However, unlike conventional databases, HyperGraph is designed to manage complex information and it recognizes from the start that we are interested in recording data because of its informational import. That is, we are interested in the meaning and interpretation of the data. We record data because we need to manage information.
 
 The distinction between data and information is intuitively well-understood. While the Webster dictionary loosely defines data as “factual information” and information as “knowledge obtained from” or “communication  of such and such”, in science the two terms are better narrowed down. Data is usually understood to mean some raw, isolated, uninterpreted content in computer memory (or on paper), and information is interpreted data or, in other words, data placed in context and acted upon. Thus, the term information carries in its connotation the notion of semantics and semantics is only possible when there is some process involved, when there are some dynamics.
