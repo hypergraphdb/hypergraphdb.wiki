@@ -1,3 +1,5 @@
+# Working with Queries and Results.
+
 ## Introduction
 
 Here are a few idioms and code snippets that show how to do queries with HGDB and how to work with result sets. Full documentation of the API is within the Javadocs.
