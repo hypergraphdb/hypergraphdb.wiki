@@ -1,4 +1,6 @@
-# Installing from Source Code
+# Compilation and Deployment
+
+## Installing from Source Code
 
 The HyperGraphDB source code resides in the [Subversion repository](http://code.google.com/p/hypergraphdb/source/checkout) and releases are structured following standard Subversion conventions:
 
@@ -25,7 +27,7 @@ The directory structure under `core`, `viewer`, and each application module roug
 | `etc/` | Optional, self-explanatory directories depending on the component.                         |
 
 
-# Compiling the Source
+## Compiling the Source
 
 HyperGraphDB uses the [ANT build system](http://ant.apache.org). You can compile the entire package, or individual components with the top-level ant script. You can also compile individual components from their own home directories by running their respective ant scripts.
 
@@ -75,6 +77,6 @@ gcj -shared --classpath=jars/db.jar dbjava.o hypergraphdb.jar -o hgdb.so
 Again, add `-fPIC` if you are building on a 64-bit system. This will produce a shared library called `hgdb.so` that can be loaded from C++ applications.
 
 
-# Deployment
+## Deployment
 
 Deployment of HyperGraphDB and/or its application modules is described in [Deploying Applications](IntroInstall#Deploying_Applications.md).
