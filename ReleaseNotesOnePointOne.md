@@ -1,3 +1,5 @@
+# Changes for HyperGraphDB, Release 1.1
+
   * Migration to Berkeley DB 11g Release 2
   * Made HGRelTypeConstructor into a HGComplexType so that relations can be found by name more easily.
   * Added the HGTransactionContext to the HGTransaction instances. Added the HyperGraph instance to its associated HGTransactionContext.
