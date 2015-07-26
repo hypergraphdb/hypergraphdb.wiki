@@ -1,3 +1,5 @@
+# Configuration of the XMPP Network Interface
+
 The XMPP-based network layer for the HyperGraphDB P2P framework uses the Smack library from [Ignite Realtime](http://www.igniterealtime.org/). It is specified by setting the full classname as the `interfaceType` property and configured with the `interfaceConfig` property of the top-level P2P configuration:
 
 ```
