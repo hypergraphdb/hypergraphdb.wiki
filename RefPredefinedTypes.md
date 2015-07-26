@@ -1,3 +1,5 @@
+# Predefined Types - Bootstrapping the Type System
+
 The HyperGraph type system is bootstrapped by a set of predefined types that are usually loaded at startup time. Loading at startup time is not required, but is the normal practice as no atom can be accessed without having its type available.
 
 While HyperGraph comes with a set of predefined types that should cover most real world applications, only a handful of them are absolutely necessary. Those cannot be removed or replaced with "equivalents". They form the core of the HyperGraph type system and represents the basic notions around which it is organized. Here is a list of them:
