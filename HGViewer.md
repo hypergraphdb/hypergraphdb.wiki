@@ -1,4 +1,6 @@
-# Introduction
+# Overview of Building and Installing the HGViewer
+
+## Introduction
 
 The HGViewer is a library and an application that helps to visually represent parts of a given HyperGraph instance. It can be used as a standalone application or as a embeddable component. It is mostly based on [Piccolo](http://www.cs.umd.edu/hcil/jazz/index.shtml) project, which provides very useful visual features such as: zooming interface, infinite canvas, scene/camera support, etc. HGViewer lets you examine portions of a given HyperGraph by drawing it as a regular directed graph around a currently focused node. You can also completely examine the Java object of a given node or edge, as in a standard debugger.
 
