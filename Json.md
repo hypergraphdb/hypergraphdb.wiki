@@ -1,4 +1,6 @@
-# Introduction
+# JSON Storage as Hypergraph Structures
+
+## Introduction
 
 [JSON](http://json.org) became popular as an XML alternative for human readable structured communication between software components. However, lately it has been touted as a convenient storage data structure by various database systems labeled as "document-oriented databases" where a document is a JSON object stored as a blob and possibly indexed by various properties for quicker retrieval.
 
@@ -9,7 +11,7 @@ The representation is based on a very small (1 source file) and concise Json lib
 
 [Goto mJson Official Website](http://bolerio.github.io/mjson)
 
-# Get It
+## Get It
 
 Maven dependency:
 
@@ -46,7 +48,7 @@ And if you don't yet have HyperGraphDB in your project, make sure also you have 
     <version>1.2</version>
  </dependency>
 ```
-# Usage
+## Usage
 
 Before reading this manual, please go over the documentation of the `mJson` library to get at least some familiarity with the API.
 
@@ -210,7 +212,7 @@ assert jsonNode.getIncidenceSet(benefitsProperty)
 
 Finally, note that because `Json` primitives are immutable anyway, it always makes sense to call `assertAtom` when storing primitives. This is the approach that HyperGraphDB's own primitive type implementations take: it's a time-space tradeoff where one sacrifices insert speed for more compact storage. You are probably not going to be adding `Json` primitives directly to the database, but in case you do it is strongly recommended that you use `assertAtom`.
 
-# Implementation
+## Implementation
 
 The implementation is fairly straightforward. `Json` entities are each managed by its own type:
 
@@ -224,7 +226,7 @@ To accommodate the mJson API which is not coupled with the HyperGraphDB API, the
 
 If you care to look, you may notice some extra classes in the codebase, such as JsonTypeSchema, JsonAtomFactory etc. Those are currently not used and can be considered work in progress for future extensions of the library.
 
-# Future Work
+## Future Work
 
 Possibly enhancements of this HyperGraphDB storage component include:
 
