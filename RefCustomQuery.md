@@ -1,8 +1,10 @@
-# Introduction
+# Customizing the Query Subsystem
+
+## Introduction
 
 This is experimental code so subject to frequent changes.
 
-# Recognizing a custom indexer
+## Recognizing a custom indexer
 
 When you implement a HGIndexer, you are presumably doing it to speed up some query processing. However, the query compiler doesn't know about your indexer or how it works. One way is to directly use the index in a query expression:
 
