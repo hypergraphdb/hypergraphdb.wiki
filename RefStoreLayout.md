@@ -1,3 +1,5 @@
+# Data Store Layout
+
 The HGStore class implements the basic storage operations for the hypergraph structure. At the level of HGStore, there is a plain, untyped hypergraph structure with nodes containing raw (byte array) data and links pointing to other nodes/links. Typing and application-level HyperGraph atoms are overlaid on top of that basic structure.
 
 Each record in the hypergraph store is a key-value pair. The key is always a HGPersistentHandle (in the current implementation always an UUIDPersistentHandle). The store distinguishes between two kinds of values: raw data and links. From a HGStore perspective, links are simply arrays of HGPersistentHandles. Thus the value of link record is always a multiple of sizeof(UUID) bytes and parsed very efficiently.
