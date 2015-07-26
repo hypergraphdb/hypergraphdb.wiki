@@ -1,3 +1,5 @@
+# Storing Data in a HyperGraphDB
+
 ## Store by Adding Any Java Object to a DB Instance
 
 The short story is that you can just put in whatever object you have in a HyperGraphDB database:
