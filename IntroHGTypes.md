@@ -1,3 +1,5 @@
+# Atom Types
+
 ## HyperGraphDB is a Typed World
 
 Understanding the details of the typing system is not essential for many uses of HGDB, but it is always helpful to have a general intuition of how things work in a piece of software so we present a brief introduction here.
