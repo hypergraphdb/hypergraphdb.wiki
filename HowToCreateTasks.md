@@ -1,18 +1,20 @@
-# Introduction
+# A description on how new tasks can be created
+
+## Introduction
 
 This document is intended to give an example on how the work flow based framework can be used to create new tasks.
 
 As a definition, a task is a unit of work that needs to be fulfilled by a peer. In order to complete the task, the peer will engage in (possibly) multiple conversations with its neighbors.
 
-# Implementing a new task
+## Implementing a new task
 
-## Problem
+### Problem
 
 Consider we use a ring structure (for whatever purpose - could be replication for example). The structure requires each peer to have a next and a previous neighbor and also requires that the last peer is followed by the first (and the first is preceded by the last).
 
 The problem is how to implement a join mechanism - a peer wants "in" and, as such, must negotiate with two consecutive peers.
 
-## Algorithm
+### Algorithm
 
 The new peer (call it P) will send out message announcing that it wants to join the ring. Peers that are in the ring and are interested will reply with a proposal that will also contain the address of their successor. If peer P<sub>i</sub> replies and states that peer P<sub>j</sub> is its successor, and P decides to accept the proposal the following happens:
 
@@ -21,7 +23,7 @@ The new peer (call it P) will send out message announcing that it wants to join 
   1. If P<sub>j</sub> accepts, P will send acknowledgments to both P<sub>i</sub> and P<sub>j</sub> and everybody updates their data
   1. If P<sub>j</sub> rejects the request or fails to answer in a given time, P will send an acknowledgment to P<sub>i</sub> and start waiting for other peers.
 
-## Work flow on peer P
+### Work flow on peer P
 
 The states of the task at peer P are:
 
@@ -49,7 +51,7 @@ The states at peer P<sub>j</sub> are:
 | _Confirmed_ / _Diconfirmed_ | P confirmed / disconfirmed          |
 | _Done_    | Task is finished                    |
 
-## Implementation
+### Implementation
 
 Because the steps in the conversations are allready implemented, we will use ProposalConversation
 
