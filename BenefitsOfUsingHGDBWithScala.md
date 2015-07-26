@@ -10,7 +10,7 @@ Index
   * 3) Commented scala implementation
 
 
-# 1. Intro
+## 1. Intro
 HyperGraphDB is directly usable by other JVM-languages such as Scala. Scala is interesting not only as an everyday JVM-frontend that dramatically reduces java boilerplate, but also provides a versatile, powerful but no-risk toolset to use and easily adapt hypergraphDB in completely new ways, beyond mere syntactic sugar.
 For a more detailed introduction into scala and interesting features, checkout [this blogpost](http://scalahypergraph.blogspot.de/2012/07/interesting-scala-features.html) written with hypergraphDB in mind.
 
@@ -28,7 +28,7 @@ This post describes some simple hacks that allow to:
   * calling update on a mutated object
 
 
-# 2.ShortDemo
+## 2.ShortDemo
 
 ```
     //
@@ -114,7 +114,7 @@ This post describes some simple hacks that allow to:
 | create Link of handles a,b,c | ` graph.add(new HGPlainLink(a,b,c) ` |  ` a <-> (b,c) `       |
 | traversal on HGPlainLinks and Strings | `  HGALGenerator alGen = new DefaultALGenerator(graph, hg.type(HGPlainLink.class), hg.type(String.class)); HGTraversal trav= new HGDepthFirstTraversal(someHandle, alGen); while(trav.hasNext()){ Pair<HGHandle, HGHandle> pair = trav.next(); SomeType t = ((SomeType) graph.get(pair.getSecond()));` |  ` someHandle.typeTraverse[HGPlainLink, String](dfs = true).map(p => p.getSecond.d[String])` |
 
-# 3. Commented scala implementation
+## 3. Commented scala implementation
 A HGHandle is similar to a Java object reference: it is a pointer to some data stored in memory or on disk. Although HypergraphDB atoms are strictly typed, hghandles themselves are not typed in the java world. Furthermore, since hypergraphDB does some sophisticated form of serialization, objects obtained by graph.get(somehandle) have to be cast to their respective type.
 The following hacks aim to add intuitive usage patterns, for example by treating handles as java objects (and vice versa if required).
 This is achieved by introducing a class _TypedHandle_ which is simply parametrized by the type of the object that it references. Using three equally simple implicit conversions:
