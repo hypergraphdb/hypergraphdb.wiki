@@ -1,3 +1,5 @@
+# HyperGraphDB Documentation
+
 ## Overview Materials
 
   * HyperGraphDB Presentation - [HyperGraphDB-Presentation.pdf](http://www.hypergraphdb.org/docs/HyperGraphDB-Presentation.pdf)
