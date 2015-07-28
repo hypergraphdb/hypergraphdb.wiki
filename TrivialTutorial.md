@@ -6,38 +6,19 @@ DISCLAIMER: this page is written by Users. It is not an "official" hypergraphDB 
 
 This wiki gives a short introduction on the most common tasks you will do with hypergraphdb. These tasks include creating a database, store, query and retrieve objects and links, traverse a graph and create indexes.
 
-
 ## Overview
-
 
 ## How to setup HypergraphDB?
 You just need 3 jar files in your classpath:
-  * hgdb-version.jar
-  * hgdbbje-version.jar
-  * je-version.jar
+  * hgdb-version.jar - the core implementation and the API will most likely use
+  * hgdbbje-version.jar - the storage layer implementation using BerkeleyDB
+  * je-version.jar - the BerkeleyDB itself
 
-To get them, download hgdbdist-1.2-final.tar.gz and
-bdb50\_lin64\_libs.tgz from [here](http://code.google.com/p/hypergraphdb/downloads/list). Get the hypergraphDB jars out of the libs directory and the je.jar from the toplevel directory of the bdb50\_lin\_libs.tgz contents.
+To get them, download hgdbdist-1.3-final.tar.gz from [here](http://hypergraphdb.org/downloads). Get the jars out of the lib directory and include them in your project. Alternatively you can use the Maven dependencies as document on the [Downloads Page](http://localhost:8080/website/downloads)
 
 ## How to build?
 **Reminder**:
-most users skip this section. No need to build for typical usages of hypergraphDB.
-
-### maven
-mvn is now the build tool to use. Note, that it is not intended to be used from the top-level of the source tree. The top-level parent pom is there as a place holder for common configuration settings. Start by building 'core' and then storage/bdb-je.
-
-### ant
-There are working build.xml files with jar dependencies for the following sub-projects which have to be build separately:
-1) core - has to be build first, the others use a relative path to
-include the hgdb-1.2.jar as a dependency
-2) storage/bdb-je
-3) storage/bdb-native
-4) p2p
-
-Note: if you build all sources, i.e. both bdb-je and bdb-native, you will get some error. If uncertain, use bdb-je.
-For in-depth info, check
-[here.](http://www.hypergraphdb.org/learn?page=IntroInstall&project=hypergraphdb)
-
+No need to build for typical usages of HypergraphDB. But if you are interested in using the native implementation of BerkeleyDB or in modifying the code, you can learn more about how it is organized at the [Compilation and Deployment](CompilationAndDeployment) document. 
 
 ## How to instantiate HyperGraphDB? - Hello World
 Just a kind of 'Hello World' example to show up how easy it is to instantiate HypergraphDB and .
