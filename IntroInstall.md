@@ -12,6 +12,7 @@ As of version 1.2 all HyperGraphDB and dependencies are managed in a Maven repos
 
 Add the HyperGraphDB repository to your pom:
 ```
+<asdfasd>
  <repositories>
     <repository>
       <id>hypergraphdb</id>
