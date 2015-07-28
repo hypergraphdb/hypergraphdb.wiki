@@ -14,7 +14,7 @@ You just need 3 jar files in your classpath:
   * hgdbbje-version.jar - the storage layer implementation using BerkeleyDB
   * je-version.jar - the BerkeleyDB itself
 
-To get them, download hgdbdist-1.3-final.tar.gz from [here](http://hypergraphdb.org/downloads). Get the jars out of the lib directory and include them in your project. Alternatively you can use the Maven dependencies as document on the [Downloads Page](http://localhost:8080/website/downloads)
+To get them, download hgdbdist-1.3-final.tar.gz from [here](http://hypergraphdb.org/downloads). Get the jars out of the lib directory and include them in your project. Alternatively you can use the Maven dependencies as document on the [Downloads Page](http://hypergraphdb.org/downloads)
 
 ## How to build?
 **Reminder**:
