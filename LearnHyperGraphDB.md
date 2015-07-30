@@ -5,6 +5,12 @@
   * HyperGraphDB Presentation - [HyperGraphDB-Presentation.pdf](http://www.hypergraphdb.org/docs/HyperGraphDB-Presentation.pdf)
   * HyperGraphDB Paper, presented at the First Internation Workshop on Graph Database (IWGD 2010) and published by Springer-Verlag. The original publication is available at http://www.springer.com. You can download a copy [here](http://www.hypergraphdb.org/docs/hypergraphdb.pdf).
 
+## API
+
+The Javadoc are available at [http://hypergraphdb.org/docs/javadoc/](http://hypergraphdb.org/docs/javadoc/)
+
+The documentation at the above link includes the core, p2p and bdb-je modules.
+
 ## Tutorials
 
   * A quick [minimalistic step-by-step tutorial](TrivialTutorial.md).
