@@ -1,30 +1,26 @@
-				<h1>About</h1>
+<h1>About</h1>
 
-				<p>HyperGraphDB is a general purpose, extensible, portable, distributed, embeddable, open-source data storage mechanism. It is a graph database designed specifically for artificial intelligence and semantic web projects, it can also be used as an embedded object-oriented database for projects of all sizes.</p>
+<p>HyperGraphDB is a general purpose, extensible, portable, distributed, embeddable, open-source data storage mechanism. It is a graph database designed specifically for artificial intelligence and semantic web projects, it can also be used as an embedded object-oriented database for projects of all sizes.</p>
 
 <p>The system is reliable and <em>in production use</em> is several projects, including a search engine and our own <a href="http://www.kobrix.com/seco.jsp">Seco scripting IDE</a> where most of the runtime environment is automatically saved as a hypergraph.</p>
 
 <p>HyperGraphDB is primarily what its carefully chosen name implies: a database for storing hypergraphs. While it falls into the general family of graph databases, it is hard to categorize HyperGraphDB as yet another database because much of its design evolves around providing the means to manage structure-rich information with arbitrary layers of complexity. For instance, a relational as well as an object-oriented style of data management can be emulated. As a graph database, HyperGraphDB doesn't impose any constraints and offers much more generality than all other graph databases we've come across. The design is minimalistic at its core and the end-goal is to evolve a set of concepts and practices, combining structure and interpretation in such a way as to allow future software to meet the complexities of the real-world better that now.</p>
-				
-				
-			</div>
-			<div class="post">
-            <h1>Contributors</h1>
-            <ul>
-            <li>Borislav Iordanov</li>
-            <li>Konstantin Vandev</li>
-            <li>Ciprian Costa</li>
-            <li>Mihail Marinov</li>
-            <li>Murilo Saraiva de Queiroz</li>
-            <li>Ian Holsman</li>
-	    <li>Alain Picard</li>
-	    <li>Ingvar Bogdahn</li>
-            </ul>
-            </div>
-            <div class="post">
-			<h1>Key Facts</h1>
+
+<h1>Contributors</h1>
+<ul>
+    <li>Borislav Iordanov</li>
+    <li>Konstantin Vandev</li>
+    <li>Ciprian Costa</li>
+    <li>Mihail Marinov</li>
+    <li>Murilo Saraiva de Queiroz</li>
+    <li>Ian Holsman</li>
+    <li>Alain Picard</li>
+    <li>Ingvar Bogdahn</li>
+</ul>
+
+<h1>Key Facts</h1>
 		
-			<ul>
+<ul>
 			
     <li><a href="http://en.wikipedia.org/wiki/Hypergraph">The mathematical definition of a hypergraph</a> is an extension to the standard graph concept that allows an edge to point to more than two nodes. HyperGraphDB extends this even further by allowing edges to point to other edges as well and making every node or edge carry an arbitrary value as payload.</li>
     <li><em>The original requirements</em> that triggered the development of the system came from the <a href="http://www.opencog.org">OpenCog</a> project which is attempt at building an AGI (Artificial General Intelligence) system based on self-modifying probabilistic hypergraphs.</li>
@@ -36,10 +32,9 @@
     <li><em>Embedded in-process:</em> the database comes in the form of a software library to be used directly through its API.</li>
     <li><em>A P2P framework for distributed processing</em> has been implemented for replication/data partitioning algorithms as well as client-server style computing.</li>
 
-			</ul>					
+</ul>					
 
-    </div>
-    <div class="post">
+
 <h1>Possible Usage Scenarios</h1>
 
 <p>In a <em>server-side Java application</em>, the standard setup relies on a RDBMs together with a set of business components and a presentation tier. If you've kept up with the latest industry advances, you have a good O/R mapping tool such as Hibernate to transparently and non-intrusively convert your object structure to/from database tables. Recently, there has been a noticeable trend to replace RDBMs, especially for smaller applications by embedded in-memory databases with less sophisticated, but typically much faster querying capabilities.</p>
