@@ -13,25 +13,17 @@ The distribution is available as a zip or tar.gz archive. It contains all core c
 
 <a class="readmore" href="learn?page=ReleaseNotesOnePointThree&project=hypergraphdb">Change List</a> (from 1.2)
 
-<p class="boxDownloadWin">				
-   <a href="http://hypergraphdb.org/files/hgdbdist-1.3-final.zip" class="linksDownload">hgdbdist-1.3-final.zip</a>
-</p>
+<p class="boxDownloadWin"><a href="http://hypergraphdb.org/files/hgdbdist-1.3-final.zip" class="linksDownload">hgdbdist-1.3-final.zip</a></p>
 
-<p class="boxDownloadLin">
-    <a href="http://hypergraphdb.org/files/hgdbdist-1.3-final.tar.gz" class="linksDownload">hgdbdist-1.3-final.tar.gz</a><br/>	 
-</p>
+<p class="boxDownloadLin"><a href="http://hypergraphdb.org/files/hgdbdist-1.3-final.tar.gz" class="linksDownload">hgdbdist-1.3-final.tar.gz</a><br/></p>
               
 ## Previous Release - 1.2
 
 <a class="readmore" href="learn?page=ReleaseNotesOnePointTwo&project=hypergraphdb">Change List</a> (from 1.1)
 
-<p class="boxDownloadWin">				
-   <a href="http://hypergraphdb.org/files/hgdbdist-1.2-final.zip" class="linksDownload">hgdbdist-1.2-final.zip</a>
-</p>
+<p class="boxDownloadWin"><a href="http://hypergraphdb.org/files/hgdbdist-1.2-final.zip" class="linksDownload">hgdbdist-1.2-final.zip</a></p>
 
-<p class="boxDownloadLin">
-    <a href="http://hypergraphdb.org/files/hgdbdist-1.2-final.tar.gz" class="linksDownload">hgdbdist-1.2-final.tar.gz</a><br/>	 
-</p>
+<p class="boxDownloadLin"><a href="http://hypergraphdb.org/files/hgdbdist-1.2-final.tar.gz" class="linksDownload">hgdbdist-1.2-final.tar.gz</a><br/></p>
 
 ## Maven Repository
 
@@ -60,34 +52,19 @@ Add the relevant dependencies (minimal set of components with BerkeleyDB JE stor
 
 The archives below contain source, binaries, native dependencies and javadocs for the respective major platform. For other downloads, including patched binaries and application component binaries, please visit the <a href="http://code.google.com/p/hypergraphdb/downloads/list">Google download area</a>. 
 
-<p class="post-footer align-left">					
-    <a class="readmore" href="learn?page=ReleaseNotesOnePointOne&project=hypergraphdb">Change List</a> (from 1.0)
-</p>                
-<p class="boxDownloadWin">
-    <a href="http://hypergraphdb.org/files/hypergraphdb-1.1.zip" class="linksDownload">hypergraphdb-1.1.zip</a>
-</p>
+<a class="readmore" href="learn?page=ReleaseNotesOnePointOne&project=hypergraphdb">Change List</a> (from 1.0)
 
-<p class="boxDownloadLin">
-    <a href="http://hypergraphdb.org/files/hypergraphdb-1.1.tar.gz" class="linksDownload">hypergraphdb-1.1.tar.gz</a><br/>	 
-</p>
+<p class="boxDownloadWin"><a href="http://hypergraphdb.org/files/hypergraphdb-1.1.zip" class="linksDownload">hypergraphdb-1.1.zip</a></p>
 
-<p class="boxDownloadMac">
-    <a href="http://hypergraphdb.org/files/hypergraphdb-1.1-macos.tar.gz" class="linksDownload">hypergraphdb-1.1-macos.tar.gz</a><br/>
-</p>
+<p class="boxDownloadLin"><a href="http://hypergraphdb.org/files/hypergraphdb-1.1.tar.gz" class="linksDownload">hypergraphdb-1.1.tar.gz</a><br/></p>
+
+<p class="boxDownloadMac"><a href="http://hypergraphdb.org/files/hypergraphdb-1.1-macos.tar.gz" class="linksDownload">hypergraphdb-1.1-macos.tar.gz</a><br/></p>
                 
 <h3>Release 1.0</h3>
-<p class="boxDownloadWin">
-    <a href="http://hypergraphdb.org/files/hypergraphdb-1.0.zip" class="linksDownload">hypergraphdb-1.0.zip</a>
-</p>
+<p class="boxDownloadWin"><a href="http://hypergraphdb.org/files/hypergraphdb-1.0.zip" class="linksDownload">hypergraphdb-1.0.zip</a></p>
 
-<p class="boxDownloadLin">
-    <a href="http://hypergraphdb.org/files/hypergraphdb-1.0.tar.gz" class="linksDownload">hypergraphdb-1.0.tar.gz</a><br/>	 
-</p>
+<p class="boxDownloadLin"><a href="http://hypergraphdb.org/files/hypergraphdb-1.0.tar.gz" class="linksDownload">hypergraphdb-1.0.tar.gz</a><br/></p>
 
-<p class="boxDownloadMac">
-    <a href="http://hypergraphdb.org/files/hypergraphdb-1.0-macos.tar.gz" class="linksDownload">hypergraphdb-1.0-macos.tar.gz</a><br/>
-</p>
+<p class="boxDownloadMac"><a href="http://hypergraphdb.org/files/hypergraphdb-1.0-macos.tar.gz" class="linksDownload">hypergraphdb-1.0-macos.tar.gz</a><br/></p>
 
-<p class="post-footer">					
-    License <a href="http://www.gnu.org/licenses/lgpl.html">LGPL</a>
-</p>
+License <a href="http://www.gnu.org/licenses/lgpl.html">LGPL</a>
