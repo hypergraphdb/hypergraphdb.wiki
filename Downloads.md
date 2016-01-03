@@ -31,7 +31,7 @@ HyperGraphDB is also available from the following Maven repository:http://hyperg
     &lt;repositories&gt;
       &lt;repository&gt;
         &lt;id&gt;hypergraphdb&lt;/id&gt;
-        &lt;url&gt;http://hypergraphdb.org/maven&lt;/url&gt;
+        &lt;url&gt;http://hypergraphdb.org/maven &lt;/url&gt;
       &lt;/repository&gt;
     &lt;/repositories&gt;
 </code></pre>
