@@ -22,7 +22,7 @@
 		
 <ul>
 			
-    <li><a href="http://en.wikipedia.org/wiki/Hypergraph">The mathematical definition of a hypergraph</a> is an extension to the standard graph concept that allows an edge to point to more than two nodes. HyperGraphDB extends this even further by allowing edges to point to other edges as well and making every node or edge carry an arbitrary value as payload.</li>
+    <li><a target="_blank" href="http://en.wikipedia.org/wiki/Hypergraph">The mathematical definition of a hypergraph</a> is an extension to the standard graph concept that allows an edge to point to more than two nodes. HyperGraphDB extends this even further by allowing edges to point to other edges as well and making every node or edge carry an arbitrary value as payload.</li>
     <li><em>The original requirements</em> that triggered the development of the system came from the <a href="http://www.opencog.org">OpenCog</a> project which is attempt at building an AGI (Artificial General Intelligence) system based on self-modifying probabilistic hypergraphs.</li>
     <li><em>The basic unit of storage</em> in HyperGraphDB is called an atom. Each atom is typed, has an arbitrary value and can point to zero or more other atoms.</li>
     <li><em>Data types</em> are managed by a general, extensible type system embedded itself as a hypergraph structure. Types are themselves atoms as everybody else, but with a particular role (well, as everybody else too).</li>
