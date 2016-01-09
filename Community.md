@@ -13,5 +13,5 @@ usage discussions.</p>
 <p>Project hosting:<a href="https://github.com/hypergraphdb/hypergraphdb">https://github.com/hypergraphdb/hypergraphdb</a></p>
 				
 <p class="readmore">
-<a href="learn?page=HyperGraphDBOpportunities&project=hypergraphdb">Read more</a> on joining the programming effort.
+<a href="index.html?page=HyperGraphDBOpportunities&project=hypergraphdb">Read more</a> on joining the programming effort.
 </p>
