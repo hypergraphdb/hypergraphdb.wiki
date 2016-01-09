@@ -11,7 +11,7 @@ The distribution is available as a zip or tar.gz archive. It contains all core c
 
 **Maven users, please see below.**
 
-<a class="readmore" href="index.html?page=ReleaseNotesOnePointThree&project=hypergraphdb">Change List</a> (from 1.2)
+<a class="readmore" href="/?page=ReleaseNotesOnePointThree&project=hypergraphdb">Change List</a> (from 1.2)
 
 <p class="boxDownloadWin"><a href="http://hypergraphdb.org/files/hgdbdist-1.3-final.zip" class="linksDownload">hgdbdist-1.3-final.zip</a></p>
 
@@ -19,7 +19,7 @@ The distribution is available as a zip or tar.gz archive. It contains all core c
               
 ## Previous Release - 1.2
 
-<a class="readmore" href="index.html?page=ReleaseNotesOnePointTwo&project=hypergraphdb">Change List</a> (from 1.1)
+<a class="readmore" href="/?page=ReleaseNotesOnePointTwo&project=hypergraphdb">Change List</a> (from 1.1)
 
 <p class="boxDownloadWin"><a href="http://hypergraphdb.org/files/hgdbdist-1.2-final.zip" class="linksDownload">hgdbdist-1.2-final.zip</a></p>
 
@@ -52,7 +52,7 @@ Add the relevant dependencies (minimal set of components with BerkeleyDB JE stor
 
 The archives below contain source, binaries, native dependencies and javadocs for the respective major platform. For other downloads, including patched binaries and application component binaries, please visit the <a href="http://code.google.com/p/hypergraphdb/downloads/list">Google download area</a>. 
 
-<a class="readmore" href="index.html?page=ReleaseNotesOnePointOne&project=hypergraphdb">Change List</a> (from 1.0)
+<a class="readmore" href="/?page=ReleaseNotesOnePointOne&project=hypergraphdb">Change List</a> (from 1.0)
 
 <p class="boxDownloadWin"><a href="http://hypergraphdb.org/files/hypergraphdb-1.1.zip" class="linksDownload">hypergraphdb-1.1.zip</a></p>
 
