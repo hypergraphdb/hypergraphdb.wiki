@@ -55,6 +55,7 @@ Watch a presentation by Victor Puente (in Portuguese) given at Sao Paulo TDC con
     <tr><td><a href="learn?page=SesameSail&project=hypergraphdb">RDF via Sail</a></td><td>Implementation of the RDF standard using the <a target="_blank" href="http://www.openrdf.org">openRDF.org</a> Sesame framework.</td></tr>
     <tr><td><a href="learn?page=OwlTwoPointZero&project=hypergraphdb">OWL 2.0</a></td><td>Full implementation of the OWL 2.0 standard with distributed versioning and a 
     <a target="_blank" href="http://protege.stanford.edu">Protege</a> plugin.</td></tr>
+    <tr><td><a href="learn?page=ProtegePlugin&project=hypergraphdb">Protege Plugin</a></td><td>Integration of HyperGraphDB backed ontology storage into the popular <a target="_blank" href="http://protege.stanford.edu">Protege</a> ontology editor. Full GUI support for the distributed version control management with pull, push, commit, revision graph, history and everything you would expect from a modern version control system.</td></tr>
     <tr><td><a href="learn?page=TuProlog&project=hypergraphdb">TuProlog</a></td><td>Integration with the TuProlog interpreter for reasoning over hypergraphs through Prolog.</td></tr>
     <tr><td><a href="learn?page=XmlSchema&project=hypergraphdb">XmlSchema</a></td><td>Implementation of the XML Schema standard within the HyperGraphDB type system.<em>[incomplete]</em></td></tr>
     <tr><td><a href="learn?page=NeuralNets&project=hypergraphdb">Feedforward Neural Nets</a></td><td>Implementation for a feed-forward 3-layer neural net as a hypergraph</td></tr>
