@@ -1,4 +1,4 @@
-# Configuring the XMPP Server
+# Configuring the Openfire XMPP Server
 
 In general, any standard compliant XMPP server can be used. Since we relying on the Smack client libraries by <a href="http://www.igniterealtime.com" target="_blank">Ignite Realtime</a>, we have used their <a href="http://www.igniterealtime.org/projects/openfire/index.jsp">OpenFire</a> server so far and we highly recommend it. To install the server:
 
