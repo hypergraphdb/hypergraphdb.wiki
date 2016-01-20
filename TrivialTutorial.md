@@ -9,16 +9,18 @@ This wiki gives a short introduction on the most common tasks you will do with h
 ## Overview
 
 ## How to setup HypergraphDB?
-You just need 3 jar files in your classpath:
+You need 3 jar files in your classpath:
   * hgdb-version.jar - the core implementation and the API will most likely use
   * hgdbbje-version.jar - the storage layer implementation using BerkeleyDB
   * je-version.jar - the BerkeleyDB itself
 
-To get them, download hgdbdist-1.3-final.tar.gz from [here](http://hypergraphdb.org/downloads). Get the jars out of the lib directory and include them in your project. Alternatively you can use the Maven dependencies as document on the [Downloads Page](http://hypergraphdb.org/downloads)
+To get them, download hgdbdist-1.3-final.tar.gz from [here](http://hypergraphdb.org/downloads). Get the jars out of the lib directory and include them in your project. Alternatively you can use the Maven dependencies as documented on the [Downloads Page](http://hypergraphdb.org/downloads).
+
 
 ## How to build?
 **Reminder**:
 No need to build for typical usages of HypergraphDB. But if you are interested in using the native implementation of BerkeleyDB or in modifying the code, you can learn more about how it is organized at the [Compilation and Deployment](CompilationAndDeployment) document. 
+If you work with sources, then it is required to provide two files that are necessary to bootstrap the typesystem, (otherwise you get a NPE caused in org.hypergraphdb.util.PredefinedTypesConfig.readIt). They are located under core/src/config/ and there org/hypergraphdb/types and types_intid. Getting these two files to load properly is not obvious. In the Intellij IDE, select your module in the project settings and in the dependency section, click on the "+" below and click "jar or directories". When you select the config path (see above), it asks you what kind of resource it contains. Counterintuitively, you must select "sources" here.
 
 ## How to instantiate HyperGraphDB? - Hello World
 Just a kind of 'Hello World' example to show up how easy it is to instantiate HypergraphDB and .
