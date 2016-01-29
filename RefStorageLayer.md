@@ -6,5 +6,11 @@ The main, top-level interface to implement is `HGStoreImplementation`:
 
 http://hypergraphdb.org/docs/javadoc/org/hypergraphdb/storage/HGStoreImplementation.html
 
+The `HGStoreImplementation` is required to store raw data, `HGHandle[]` tuples and sorted _incidence sets_. Moreover, it has to provide a transaction factory so that DB operations can be conducted within the scope of a transaction. That is more or less all that is required of it. There is some wiggle room on the level of transactionality provided, depending on how HGDB itself is being used. More on that below.
+
+And the most important related interface is the `HGIndex` which represents a key-value store:
+
+http://hypergraphdb.org/docs/javadoc/org/hypergraphdb/HGIndex.html
+
 
 
