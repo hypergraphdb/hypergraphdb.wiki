@@ -53,7 +53,7 @@ Watch a presentation by Victor Puente (in Portuguese) given at Sao Paulo TDC con
     <tr><td><a href="/?page=WordNet&project=hypergraphdb">WordNet</a></td><td>Representation of the lexical WordNet database from Princeton.</td></tr>
     <tr><td><a href="/?page=TopicMaps&project=hypergraphdb">TopicMaps</a></td><td>Implementation of the Topic Maps 1.0 standard.</td></tr>
     <tr><td><a href="/?page=SesameSail&project=hypergraphdb">RDF via Sail</a></td><td>Implementation of the RDF standard using the <a target="_blank" href="http://www.openrdf.org">openRDF.org</a> Sesame framework.</td></tr>
-    <tr><td><a href="/?page=OwlTwoPointZero&project=hypergraphdb">OWL 2.0</a></td><td>Full implementation of the OWL 2.0 standard with distributed versioning and a 
+    <tr><td><a href="/?page=Home&project=owl">OWL 2.0</a></td><td>Full implementation of the OWL 2.0 standard with distributed versioning and a 
     <a target="_blank" href="http://protege.stanford.edu">Protege</a> plugin.</td></tr>
     <tr><td><a href="/?page=ProtegePlugin&project=hypergraphdb">Protege Plugin</a></td><td>Integration of HyperGraphDB backed ontology storage into the popular <a target="_blank" href="http://protege.stanford.edu">Protege</a> ontology editor. Full GUI support for the distributed version control management with pull, push, commit, revision graph, history and everything you would expect from a modern version control system.</td></tr>
     <tr><td><a href="/?page=TuProlog&project=hypergraphdb">TuProlog</a></td><td>Integration with the TuProlog interpreter for reasoning over hypergraphs through Prolog.</td></tr>
