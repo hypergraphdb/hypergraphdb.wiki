@@ -20,7 +20,7 @@ The Javadocs are available at [http://hypergraphdb.org/docs/javadoc/](http://hyp
 
 ## Tutorials
 
-  * A quick [minimalistic step-by-step tutorial](TrivialTutorial.md).
+  * A concise, user-made [Getting-Started tutorial](https://github.com/hypergraphdb/hypergraphdb/wiki/GettingStarted).
   * The official [HyperGraphDB tutorial](FirstSteps.md) walks you through installation and the main features of the software, covering data storage, querying, traversals, indexing etc.
   * The [Getting Started with a HyperGraphDB Peer-to-Peer Network](PeerToPeerTutorial.md) tutorial walks you through the basics of setting a P2P network, gives some background on the communication framework used and finishes with a simple example of moving atoms from one peer to another.
   * A tutorial blog about using HyperGraphDB with the Scala programming language can be found at http://scalahypergraph.blogspot.de/.
