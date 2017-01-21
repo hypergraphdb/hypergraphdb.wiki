@@ -10,10 +10,37 @@ This wiki gives a short introduction on the most common tasks you will do with h
 
 ## Setting up HypergraphDB
 Fastest way to setup HypergraphDB is using Maven. Here is an example pom file (long line):
-
-	<?xml version="1.0" encoding="UTF-8"?> <project xmlns="http://maven.apache.org/POM/4.0.0"          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">     <modelVersion>4.0.0</modelVersion>     <groupId>YourGroupId</groupId>     <artifactId>YourArtifactID</artifactId>     <version>YourVersion</version>     <repositories>         <repository>             <id>hypergraphdb</id>             <url>http://hypergraphdb.org/maven</url>         </repository>     </repositories>     <dependencies>         <dependency>             <groupId>com.sleepycat</groupId>             <artifactId>je</artifactId>             <version>5.0.34</version>         </dependency>         <dependency>             <groupId>org.hypergraphdb</groupId>             <artifactId>hgdb</artifactId>             <version>1.3</version>         </dependency>         <dependency>             <groupId>org.hypergraphdb</groupId>             <artifactId>hgbdbje</artifactId>             <version>1.3</version>         </dependency>     </dependencies> </project>
-
-
+```
+<?xml version="1.0" encoding="UTF-8"?> <project xmlns="http://maven.apache.org/POM/4.0.0"          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">  
+  <modelVersion>4.0.0</modelVersion>     
+  <groupId>YourGroupId</groupId>     
+  <artifactId>YourArtifactID</artifactId>     
+  <version>YourVersion</version>     
+  <repositories>          
+    <repository>             
+      <id>hypergraphdb</id>             
+      <url>http://hypergraphdb.org/maven</url>         
+    </repository>     
+  </repositories>     
+  <dependencies>         
+    <dependency>             
+      <groupId>com.sleepycat</groupId>             
+      <artifactId>je</artifactId>             
+      <version>5.0.34</version>         
+    </dependency>         
+    <dependency>             
+      <groupId>org.hypergraphdb</groupId>             
+      <artifactId>hgdb</artifactId>             
+      <version>1.3</version>         
+    </dependency>         
+    <dependency>             
+      <groupId>org.hypergraphdb</groupId>             
+      <artifactId>hgbdbje</artifactId>             
+      <version>1.3</version>         
+    </dependency>     
+  </dependencies> 
+</project>
+```
 
 Alternatively, you can use jar files. You'll need 3 jar files in your classpath:
   * hgdb-version.jar - the core implementation and the API will most likely use
