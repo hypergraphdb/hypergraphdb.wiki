@@ -7,7 +7,7 @@
 
 ## APIs
 
-The Javadocs are available at [http://hypergraphdb.org/docs/javadoc/](http://hypergraphdb.org/docs/javadoc/) - includes the core, p2p and bdb-je modules.
+Javadocs are available at [http://hypergraphdb.org/docs/javadoc/](http://hypergraphdb.org/docs/javadoc/) - includes the core, p2p and bdb-je modules.
 
 **Modules**
 
