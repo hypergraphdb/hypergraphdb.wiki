@@ -16,7 +16,7 @@ The Javadocs are available at [http://hypergraphdb.org/docs/javadoc/](http://hyp
  * Dataflow Framework - http://hypergraphdb.org/docs/apps/dataflow/
  * WordNet - http://hypergraphdb.org/docs/apps/wordnet/
  * JSON Graph-Based Storage - http://hypergraphdb.org/docs/apps/mjson/
- * Prolog (Alice Integration) - http://hypergraphdb.org/docs/apps/dataflow/
+ * Prolog (Alice Integration) - http://hypergraphdb.org/docs/apps/prolog/
 
 ## Tutorials
 
