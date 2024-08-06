@@ -19,7 +19,7 @@ Fastest way to setup HypergraphDB is using Maven. Here is an example pom file (l
   <repositories>          
     <repository>             
       <id>hypergraphdb</id>             
-      <url>http://hypergraphdb.org/maven</url>         
+      <url>https://hypergraphdb.org/maven</url>         
     </repository>     
   </repositories>     
   <dependencies>         
